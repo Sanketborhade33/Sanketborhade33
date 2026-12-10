@@ -132,25 +132,13 @@ A multi-agent AI system that automates GitHub pull request reviews, detects secu
 
 ---
 
-### 3. Reddit-Based Sentiment and Emotion Analysis
 
-An NLP research project focused on extracting sentiment and emotional insights from Reddit discussions.
-
-**Focus Areas:** Natural Language Processing, Sentiment Analysis, Emotion Classification, RoBERTa, EmoBERTa.
-
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanketborhade33/Reddit-based-sentiment-and-emotion-analysis)
 
 ---
 
-### 4. Customer Churn Prediction
 
-A machine learning project focused on predicting customer churn and identifying customer retention patterns.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Sanketborhade33/churn-prediction-2)
-
----
-
-### 5. E-Commerce Sales & Profit Intelligence
+### 3. E-Commerce Sales & Profit Intelligence
 
 A data analytics project focused on understanding sales performance, profitability and business trends.
 
@@ -158,7 +146,7 @@ A data analytics project focused on understanding sales performance, profitabili
 
 ---
 
-### 6. Supply Chain Operations Analytics
+### 4. Supply Chain Operations Analytics
 
 An end-to-end analytics project using Python, PostgreSQL, SQL and Power BI to analyze sales, profitability, delivery performance and operational risk.
 
